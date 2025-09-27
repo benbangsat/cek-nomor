@@ -1,0 +1,87 @@
+[0927/190728.300:INFO:CONSOLE(115)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yD/r/SXAnfmlp97O.js (115)
+[0927/190728.580:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Feature xr-spatial-tracking's parameters are ignored.", source:  (0)
+[0927/190728.580:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'attribution-reporting'.", source:  (0)
+[0927/190728.580:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'compute-pressure'.", source:  (0)
+[0927/190728.582:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'interest-cohort'.", source:  (0)
+[0927/190728.582:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'private-state-token-issuance'.", source:  (0)
+[0927/190728.582:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'shared-storage'.", source:  (0)
+[0927/190728.582:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'.", source:  (0)
+[0927/190728.582:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'private-state-token-redemption'.", source:  (0)
+[0927/190728.582:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'unload'.", source:  (0)
+[0927/190728.582:INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'window-management'.", source:  (0)
+[0927/190728.582:INFO:CONSOLE(0)] "Document-Policy HTTP header: Unrecognized document policy feature name include-js-call-stacks-in-crash-reports.", source: https://web.whatsapp.com/ (0)
+[0927/190733.229:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190733.229:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190733.229:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190733.230:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190733.231:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.410:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.410:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.410:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.411:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.412:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.412:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.412:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.412:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.412:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.412:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.412:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.413:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.413:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.413:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.413:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.413:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.413:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.413:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.413:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.415:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.415:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.415:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.415:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.415:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.415:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.416:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.417:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.418:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.418:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.418:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.418:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.418:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.419:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.419:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.419:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.419:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.420:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.420:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.421:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.421:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.421:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.421:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.421:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.421:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.422:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.422:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.422:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.422:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.422:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.422:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.422:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.422:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.422:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.422:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.422:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.422:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.424:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.424:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.424:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.424:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.424:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.424:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.424:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.424:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.425:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.425:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.425:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.425:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190734.428:WARNING:backend_impl.cc(1816)] Destroying invalid entry.
+[0927/190835.891:INFO:CONSOLE(115)] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yD/r/SXAnfmlp97O.js (115)
